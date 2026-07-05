@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-07-05T20:37:25.579Z",
+  "total": 4,
+  "url": "https://ethiojobs.net",
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Job 1",
+      "company": "Unknown Company",
+      "location": "Unknown Location",
+      "link": "#",
+      "date": "Unknown Date",
+      "source": "EthioJobs.net"
+    },
+    {
+      "id": 2,
+      "title": "Job 2",
+      "company": "Unknown Company",
+      "location": "Unknown Location",
+      "link": "#",
+      "date": "Unknown Date",
+      "source": "EthioJobs.net"
+    },
+    {
+      "id": 3,
+      "title": "Job 3",
+      "company": "Unknown Company",
+      "location": "Unknown Location",
+      "link": "#",
+      "date": "Unknown Date",
+      "source": "EthioJobs.net"
+    },
+    {
+      "id": 4,
+      "title": "Job 4",
+      "company": "Unknown Company",
+      "location": "Unknown Location",
+      "link": "#",
+      "date": "Unknown Date",
+      "source": "EthioJobs.net"
+    }
+  ]
+}
